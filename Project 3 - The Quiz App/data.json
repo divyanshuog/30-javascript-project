@@ -1,0 +1,113 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is JavaScript primarily used for?",
+      "option": [
+      "Styling Web Pages",
+      "Structuring Web Pages",
+      "Making Web Pages Interactive",
+      "Designing Databases"
+      ],
+      "answer": "c"
+    },
+    {
+      "id":2,
+      "question": "Which keyword is used to declare a variable that can be reassigned?",
+      "option": [
+      "const",
+      "let",
+      "var",
+      "Both let and var"
+      ],
+      "answer": "d"
+    },
+    {
+      "id":3,
+      "question": "What will typeof null return in JavaScript?",
+      "option": [
+      "null",
+      "object",
+      "undefined",
+      "number"
+      ],
+      "answer": "b"
+    },
+    {
+      "id":4,
+      "question": "Which method is used to add an element at the end of an array?",
+      "option": [
+        "push()",
+        "pop()",
+        "shift()",
+        "unshift()"
+      ],
+      "answer": "a"
+    },
+    {
+      "id":5,
+      "question": "What will be the output of: console.log(2 + \"2\");",
+      "option": [
+        "4",
+        "22",
+        "NaN",
+        "Error"
+      ],
+      "answer": "b"
+    },
+    {
+      "id":6,
+      "question": "Which of the following is NOT a JavaScript data type?",
+      "option": [
+      "Number",
+      "Boolean",
+      "Float",
+      "Undefined"
+      ],
+      "answer": "c"
+    },
+    {
+      "id":7,
+      "question": "How do you write a single-line comment in JavaScript?",
+      "option": [
+      "<!-- comment -->",
+      "/* comment */",
+      "// comment",
+      "# comment"
+      ],
+      "answer": "c"
+    },
+    {
+      "id":8,
+      "question": "Which function is used to convert a string into an integer?",
+      "option": [
+      "parseInt()",
+      "parseFloat()",
+      "Number()",
+      "All of the above"
+      ],
+      "answer": "d"
+    },
+    {
+      "id":9,
+      "question": "What does the === operator do in JavaScript?",
+      "option": [
+      "Compares values only",
+      "Compares data types only",
+      "Compares both value and type",
+      "Assigns a value"
+      ],
+      "answer": "c"
+    },
+    {
+      "id":10,
+      "question": "Which event occurs when a user clicks on an HTML element?",
+      "option": [
+      "onhover",
+      "onpress",
+      "onclick",
+      "onchange"
+      ],
+      "answer": "c"
+    }
+]}

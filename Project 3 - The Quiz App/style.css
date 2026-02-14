@@ -1,0 +1,168 @@
+*{
+    font-family: sans-serif;
+}
+.statement{
+    display: none;
+}
+.container{
+    display:inline-flex;
+    flex-direction: row;
+    background-color: #FFEFBA;
+    gap: 20px;
+    padding:50px;
+    border-radius: 20px;
+    margin-top: 70px;
+    margin-inline: 25%;
+}
+/* Grid Alignment of .mainContainer */
+.mainContainer{
+    display: grid;
+    grid-template-columns: repeat(2,340px);
+    grid-template-rows: 80px repeat(1,1fr) 60px 60px;
+    grid-template-areas:"heading heading"
+                        "question question"
+                        "optionA optionB"
+                        "optionC optionD";
+    background: linear-gradient(90deg, #8DE9D5, #32C4C0);
+    border-radius: 20px;
+    gap: 10px;
+    padding: 0px 30px 30px;
+    box-shadow: 1px 1px 13px 0px rgba(0,0,0,0.64);
+
+}
+.mainContainer .heading{
+    grid-area: heading;
+    text-align: center;
+    align-self:center;
+    margin:0px;
+}
+.mainContainer .question{
+    padding: 20px 60px;
+    grid-area: question;
+    background-color: white;
+    border-radius: 12px;
+    margin: 5px 0px;
+    position: relative;
+    user-select:auto;
+}
+.mainContainer .question img{
+    position: absolute;
+    height: 35px;
+    width: 35px;
+    top: 17px;
+    left: 15px;
+}
+.mainContainer .optionBtn{
+    background-color: white;
+    border-radius: 14px;
+    outline: none;
+    border:none;
+    font-size: 20px;
+    text-align: left;
+    padding-left: 55px;
+    position: relative;
+    cursor: pointer;
+}
+.mainContainer .optionBtn:hover{
+    background-color: rgb(212, 212, 212);
+}
+.mainContainer .optionBtn img{
+    position: absolute;
+    height: 30px;
+    width: 30px;
+    top: 15px;
+    left: 15px;
+}
+.mainContainer .a{
+    grid-area: optionA;
+}
+.mainContainer .b{
+    grid-area: optionB;
+}
+.mainContainer .c{
+    grid-area: optionC;
+}
+.mainContainer .d{
+    grid-area: optionD;
+}
+/* Grid Alignment of .navContainer */
+.navContainer{
+    height: auto;
+    display: grid;
+    gap:5px;
+    grid-template-columns: repeat(2,35px);
+    grid-template-rows: repeat(6,35px);
+    grid-template-areas:"left-arrow right-arrow"
+                        "one two"
+                        "three four"
+                        "five six"
+                        "seven eight"
+                        "nine ten";
+    background: linear-gradient(90deg, #FF930F, #FFF95B);
+    box-shadow: 1px 1px 13px 0px rgba(0,0,0,0.64);
+    padding:0px 30px;
+    border-radius: 20px;
+    align-content: center;
+}
+.navContainer .img{
+    content: '';
+    border-radius: 10px;
+    height:35px;
+    width: 35px;
+    background-size: cover;
+    outline: none;
+    border:none;
+    cursor: pointer;
+    user-select: none;
+}
+.navContainer .img:hover{
+    opacity: 0.6;
+}
+.navContainer .left-arrow{
+    grid-area: left-arrow;
+    background-image: url(Images/left-arrow.png);
+}
+.navContainer .right-arrow{
+    grid-area: right-arrow;
+    background-image: url(Images/right-arrow.png);
+}
+.navContainer .one{
+    grid-area: one;
+    background-image: url(Images/1.png);
+}
+.navContainer .two{
+    grid-area: two;
+    background-image: url(Images/2.png);
+}
+.navContainer .three{
+    grid-area: three;
+    background-image: url(Images/3.png);
+}
+.navContainer .four{
+    grid-area: four;
+    background-image: url(Images/4.png);
+}
+.navContainer .five{
+    grid-area: five;
+    background-image: url(Images/5.png);
+}
+.navContainer .six{
+    grid-area: six;
+    background-image: url(Images/6.png);
+}
+.navContainer .seven{
+    grid-area: seven;
+    background-image: url(Images/7.png);
+}
+.navContainer .eight{
+    grid-area: eight;
+    background-image: url(Images/8.png);
+}
+.navContainer .nine{
+    grid-area: nine;
+    background-image: url(Images/9.png);
+}
+.navContainer .ten{
+    grid-area: ten;
+    background-image: url(Images/10.png);
+}

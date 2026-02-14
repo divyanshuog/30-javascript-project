@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Image/icon.jpg" type="Image/jpg">
+</head>
+<body>
+    
+    <div class="card">
+        <h1>The Weather App</h1>
+        <div class="value">
+            <button class="crossBtn"><img src="Image/cross.png"></button>
+            <input type="text" class="myInput" placeholder="type city name">
+            <button class="myBtn"><img src="Image/search.png"></button>
+        </div>
+        <p class="error" style="text-align: left; margin-top:10px; margin-left:74px; display:none; ">invalid input type!</p>
+        <div class="weather">
+            <img class="img" src="Image/clear.png">
+            <h1 class="deg">30°C</h1>
+            <h2 class="city">patna</h2>
+            <div class="content">
+                <img src="Image/humidity.png">
+                <div class="item-info">
+                    <h2 class="humidity">23%</h2>
+                    <p>Humidity</p>
+                </div>
+                <img src="Image/wind.png">
+                <div class="item-info">
+                    <h2 class="wind">72%</h2>
+                    <p>Wind Speed</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>

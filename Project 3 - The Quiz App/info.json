@@ -1,0 +1,72 @@
+{
+  "options":{
+    "q1": [
+    "👉 CSS is used for styling like colors, fonts, and layouts—not JavaScript.",
+    "👉 HTML gives structure to a webpage, such as headings, paragraphs, and sections.",
+    "👉 JavaScript adds actions like button clicks, form validation, animations, and dynamic content.",
+    "👉 Databases are designed using SQL or backend tools, not JavaScript directly."
+  ],
+
+  "q2": [
+    "👉 const creates a variable whose value cannot be changed later.",
+    "👉 let allows you to change the value of a variable later.",
+    "👉 var also allows reassignment but has scope-related issues.",
+    "👉 Both let and var can be reassigned, unlike const."
+  ],
+
+  "q3": [
+    "👉 null is a special value, but typeof does not return 'null'.",
+    "👉 Due to a JavaScript bug, typeof null returns 'object'.",
+    "👉 undefined means a variable has no value assigned.",
+    "👉 number is returned only for numeric values."
+  ],
+
+  "q4": [
+    "👉 push() adds a new element to the end of an array.",
+    "👉 pop() removes the last element from an array.",
+    "👉 shift() removes the first element of an array.",
+    "👉 unshift() adds an element at the beginning of an array."
+  ],
+
+  "q5": [
+    "👉 JavaScript does not convert the string automatically into a number here.",
+    "👉 The number 2 is converted to string and concatenated with \"2\".",
+    "👉 NaN occurs only when conversion fails in numeric operations.",
+    "👉 This code runs fine, so no error occurs."
+  ],
+
+  "q6": [
+    "👉 Number is a valid data type in JavaScript.",
+    "👉 Boolean stores true or false values.",
+    "👉 JavaScript does not have a separate Float type.",
+    "👉 Undefined represents variables without a value."
+  ],
+
+  "q7": [
+    "👉 This is used in HTML comments, not JavaScript.",
+    "👉 This is a multi-line comment style.",
+    "👉 // is used for single-line comments in JavaScript.",
+    "👉 # is not used for comments in JavaScript."
+  ],
+
+  "q8": [
+    "👉 parseInt() converts a string into an integer.",
+    "👉 parseFloat() converts a string into a decimal number.",
+    "👉 Number() converts a string into a number if possible.",
+    "👉 All these methods can convert strings into numbers."
+  ],
+
+  "q9": [
+    "👉 == compares only values, not data types.",
+    "👉 JavaScript does not compare only types using ===.",
+    "👉 === checks both value and data type strictly.",
+    "👉 Assignment is done using =, not ===."
+  ],
+
+  "q10": [
+    "👉 There is no onhover event in JavaScript.",
+    "👉 onpress is not a valid JavaScript event.",
+    "👉 onclick runs when a user clicks an element.",
+    "👉 onchange triggers when input value changes."
+  ]
+}}

@@ -1,0 +1,99 @@
+*{
+    font-family: sans-serif;
+}
+body{
+    margin:0px;
+    padding: 0px;
+}
+.mainContainer {
+    flex-direction: column;
+    max-width: 700px;
+    background: linear-gradient(90deg, #9BF8F4, #6F7BF7);
+    margin: 130px auto;
+    border-radius: 12px;
+    padding:50px 120px 50px 60px;
+    row-gap: 20px;
+}
+.mainContainer .heading {
+    display: flex;
+    flex-direction: row;
+    column-gap: 8px;
+}
+.mainContainer .heading img {
+    height: 35px;
+    width: 35px;
+}
+.mainContainer .heading h2 {
+    margin: 0px;
+    font-size: 30px;
+    padding-top: 2px;
+    color: white;
+}
+.mainContainer .createBtn {
+    padding: 15px 23px;
+    display: flex;
+    column-gap: 10px;
+    background: linear-gradient(135deg, #7B2CBF 0%, #9D4EDD 100%);
+    border: none;
+    border-radius: 15px;
+    color: white;
+    margin: 20px 0px;
+    cursor: pointer;
+}
+.createBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(123, 44, 191, 0.5);
+}
+.mainContainer .createBtn:active {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+.mainContainer .createBtn > img {
+    height: 15px;
+    width: 15px;
+}
+.singleNote {
+    display: flex;
+    position: relative;
+    margin-top: 25px;
+    min-height: 120px;
+    max-height: 500px;
+}
+.singleNote > textarea {
+    flex:1;
+    border:none;
+    resize:none;
+    border-radius: 6px;
+    outline: none;
+    border-left: 5px solid hsl(106, 100%, 29%); /* Green left border */
+    padding: 10px 30px 10px 15px;
+    word-wrap: break-word;
+    overflow-y: scroll;
+    box-sizing: border-box;
+}
+.singleNote #delete, #save, #edit {
+    position: absolute;
+    height: 15px;
+    width: 15px;
+    bottom: 10px;
+    right: 10px;
+    cursor: pointer;
+}
+.singleNote #save {
+    right: 35px;
+    bottom: 10.5px;
+}
+.singleNote #edit {
+    display: none;
+    right: 60px
+}
+
+
+/* .singleNote::before {
+    position: static;
+    content: '';
+    width: 7px;
+    background: red;
+    height: 120px;
+    border-radius: 6px 0px 0px 6px;
+} */

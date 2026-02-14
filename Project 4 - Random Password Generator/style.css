@@ -1,0 +1,91 @@
+* {
+    font-family: sans-serif;
+}
+
+body {
+    background: #c4c4c4;
+
+}
+
+.container {
+    background-color: rgb(13, 41, 92);
+    max-width: 650px;
+    margin: auto;
+    margin-top: 80px;
+    padding: 90px 80px;
+    border-radius: 12px;
+}
+
+#copyMessage {
+    margin-bottom: 10px;
+    color:rgb(255, 253, 253);
+    user-select: none;
+    display: none;
+    margin-top: 0px;
+    animation: 0.3sec;
+}
+
+h2 {
+    display: inline-flex;
+    flex-direction: column;
+    row-gap: 3px;
+}
+.p1 {
+    color: white;
+}
+.p2 {
+    color: rgb(23, 202, 23);
+}
+hr {
+    color: rgb(23, 202, 23);
+    width: 100%;
+}
+.passContainer {
+    display: flex;
+    flex-direction: column;
+    row-gap: 25px;
+}
+.inputContainer {
+    display: flex;
+    position: relative;
+    flex-direction: row-reverse;
+    margin-right: 36%;
+}
+.passInput {
+    display: inline-block;
+    flex: 1;
+    height: 50px;
+    border-radius: 4px;
+    outline: none;
+    border: none;
+    flex-wrap: wrap;
+    padding-left: 18px;
+    font-size:100%;
+    background: #fff;
+}
+img {
+    position: absolute;
+    height: 27px;
+    width: 27px;
+    top: 25%;
+    right:10px;
+    filter: brightness(0) saturate(100%) invert(45%) sepia(52%) saturate(445%) hue-rotate(115deg) brightness(91%) contrast(88%);
+    cursor: pointer;
+}
+.passBtn {
+    height:45px;
+    margin-right: 73%;
+    outline: none;
+    border: none;
+    border-radius: 3px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(23, 202, 23);
+    cursor: pointer;
+}
+.passBtn:hover {
+    background-color: rgb(134, 207, 134);
+}
+.passBtn:hover .btnHover {
+    transform: scale(200%)
+}
+
